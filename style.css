@@ -1,0 +1,536 @@
+/* =========================
+   RESET DASAR
+========================= */
+
+/* BAGIAN RESET SEMUA ELEMEN WEBSITE */
+*{
+
+    margin: 0; 
+    /* Untuk menghilangkan jarak luar bawaan browser */
+
+    padding: 0; 
+    /* Untuk menghilangkan jarak dalam bawaan browser */
+
+    box-sizing: border-box; 
+    /* Agar ukuran elemen lebih rapi dan stabil */
+
+    font-family: Arial, sans-serif; 
+    /* Untuk mengatur font utama website */
+}
+
+/* =========================
+   BODY / LATAR WEBSITE
+========================= */
+
+/* BAGIAN BODY / LATAR HALAMAN */
+body{
+
+    background-color: #ffb4cd; 
+    /* Untuk memberi warna background halaman */
+
+    color: #333; 
+    /* Untuk memberi warna teks utama */
+
+    line-height: 1.6; 
+    /* Untuk mengatur jarak antar baris teks */
+    
+}
+
+/* =========================
+   HEADER / NAVBAR
+========================= */
+
+/* BAGIAN HEADER / NAVBAR */
+header{
+
+    background: linear-gradient(135deg, #fc568d, #fc568d);
+    /* Untuk memberi background pink pada navbar */
+
+    padding: 15px 40px;
+    /* Untuk memberi jarak isi navbar */
+
+    position: sticky;
+    /* Untuk membuat navbar tetap di atas saat discroll */
+
+    top: 0;
+    /* Untuk menempatkan navbar di posisi paling atas */
+
+    z-index: 1000;
+    /* Untuk membuat navbar berada di lapisan paling depan */
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    /* Untuk memberi efek bayangan pada navbar */
+}
+
+/* BAGIAN ISI NAVBAR */
+nav{
+
+    display: flex;
+    /* Untuk membuat isi navbar sejajar horizontal */
+
+    justify-content: space-between;
+    /* Untuk memberi jarak kanan dan kiri */
+
+    align-items: center;
+    /* Untuk membuat isi rata tengah vertikal */
+
+    flex-wrap: wrap;
+    /* Untuk membuat navbar responsive */
+}
+
+/* BAGIAN JUDUL WEBSITE */
+nav h1{
+
+    color: white;
+    /* Untuk memberi warna putih pada judul */
+
+    font-size: 28px;
+    /* Untuk mengatur ukuran judul */
+}
+
+/* BAGIAN MENU NAVBAR */
+.menu{
+
+    display: flex;
+    /* Untuk membuat menu berjajar */
+    
+    flex-wrap: wrap;
+    /* Untuk membuat menu responsive */
+}
+
+/* BAGIAN LINK MENU */
+nav a{
+
+    color: white;
+    /* Untuk memberi warna putih pada menu */
+
+    text-decoration: none;
+    /* Untuk menghilangkan garis bawah link */
+
+    margin-left: 20px;
+    /* Untuk memberi jarak antar menu */
+
+    font-weight: bold;
+    /* Untuk menebalkan tulisan */
+
+    transition: 0.3s;
+    /* Untuk memberi animasi halus */
+}
+
+/* BAGIAN EFEK HOVER MENU */
+nav a:hover{
+
+    color: yellow;
+    /* Untuk mengubah warna menu saat disentuh cursor */
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+/* BAGIAN HERO / TAMPILAN AWAL WEBSITE */
+.hero{
+
+    height: 90vh;
+    /* Untuk mengatur tinggi hero hampir full layar */
+
+    background:
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    /* Untuk memberi overlay gelap */
+
+    url("Assets/Kantor KepDes.jpg");
+    /* Untuk memberi gambar background */
+
+    background-position: center;
+    /* Untuk memposisikan gambar di tengah */
+
+    background-size: cover;
+    /* Untuk membuat gambar memenuhi area */
+
+    background-repeat: no-repeat;
+    /* Untuk mencegah gambar berulang */
+
+    display: flex;
+    /* Untuk mengaktifkan flexbox */
+
+    justify-content: center;
+    /* Untuk membuat isi berada di tengah horizontal */
+
+    align-items: center;
+    /* Untuk membuat isi berada di tengah vertikal */
+
+    text-align: center;
+    /* Untuk membuat teks rata tengah */
+
+    color: white;
+    /* Untuk memberi warna teks putih */
+
+    padding: 20px;
+    /* Untuk memberi jarak isi */
+}
+
+/* BAGIAN ISI HERO */
+.hero-content{
+
+    max-width: 700px;
+    /* Untuk membatasi lebar isi hero */
+}
+
+/* BAGIAN JUDUL HERO */
+.hero-content h2{
+
+    font-size: 50px;
+    /* Untuk mengatur ukuran judul hero */
+
+    margin-bottom: 15px;
+    /* Untuk memberi jarak bawah */
+}
+
+/* BAGIAN PARAGRAF HERO */
+.hero-content p{
+
+    font-size: 20px;
+    /* Untuk mengatur ukuran teks */
+
+    margin-bottom: 25px;
+    /* Untuk memberi jarak bawah */
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+/* BAGIAN TOMBOL */
+.btn{
+
+    display: inline-block;
+    /* Untuk membuat tombol dapat diatur ukurannya */
+
+    background: yellow;
+    /* Untuk memberi warna tombol */
+
+    color: #333;
+    /* Untuk memberi warna teks tombol */
+
+    padding: 12px 25px;
+    /* Untuk memberi ukuran tombol */
+
+    border-radius: 30px;
+    /* Untuk membuat tombol oval */
+
+    text-decoration: none;
+    /* Untuk menghilangkan garis bawah */
+
+    font-weight: bold;
+    /* Untuk menebalkan tulisan */
+
+    transition: 0.3s;
+    /* Untuk memberi animasi halus */
+}
+
+/* BAGIAN HOVER TOMBOL */
+.btn:hover{
+
+    background: white;
+    /* Untuk mengubah warna tombol */
+
+    transform: scale(1.05);
+    /* Untuk memperbesar tombol sedikit */
+}
+
+/* =========================
+   SECTION UMUM
+========================= */
+
+/* BAGIAN SECTION */
+section{
+
+    padding: 70px 50px;
+    /* Untuk memberi jarak isi section */
+}
+
+/* BAGIAN JUDUL SECTION */
+.section-title{
+
+    text-align: center;
+    /* Untuk membuat judul rata tengah */
+
+    margin-bottom: 40px;
+    /* Untuk memberi jarak bawah */
+}
+
+/* BAGIAN TEKS JUDUL SECTION */
+.section-title h2{
+
+    font-size: 35px;
+    /* Untuk mengatur ukuran judul */
+
+    color: #fc568d;
+    /* Untuk memberi warna pink */
+}
+
+/* =========================
+   PROFIL / INFORMASI
+========================= */
+
+/* BAGIAN INFORMASI PROFIL */
+.informasi{
+
+    display: flex;
+    /* Untuk membuat gambar dan teks sejajar */
+
+    gap: 30px;
+    /* Untuk memberi jarak antar elemen */
+
+    flex-wrap: wrap;
+    /* Untuk membuat responsive */
+
+    align-items: center;
+    /* Untuk membuat isi rata tengah */
+}
+
+/* BAGIAN GAMBAR PROFIL */
+.informasi img{
+
+    width: 100%;
+    /* Untuk membuat gambar memenuhi area */
+
+    max-width: 450px;
+    /* Untuk membatasi ukuran gambar */
+
+    border-radius: 20px;
+    /* Untuk membuat sudut gambar melengkung */
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    /* Untuk memberi bayangan gambar */
+}
+
+/* BAGIAN TEKS PROFIL */
+.info-text{
+
+    flex: 1;
+    /* Untuk mengisi sisa ruang */
+}
+
+/* BAGIAN JUDUL TEKS PROFIL */
+.info-text h3{
+
+    color: #fc568d;
+    /* Untuk memberi warna judul */
+
+    margin-bottom: 15px;
+    /* Untuk memberi jarak bawah */
+
+    font-size: 28px;
+    /* Untuk mengatur ukuran judul */
+}
+
+/* BAGIAN PARAGRAF PROFIL */
+.info-text p{
+
+    margin-bottom: 15px;
+    /* Untuk memberi jarak bawah */
+
+    text-align: justify;
+    /* Untuk membuat teks rata kanan kiri */
+}
+
+/* =========================
+   CARD SECTION
+========================= */
+
+/* BAGIAN CONTAINER CARD */
+.cards{
+
+    display: flex;
+    /* Untuk membuat card berjajar */
+
+    justify-content: space-between;
+    /* Untuk memberi jarak antar card */
+
+    align-items: center;
+    /* Untuk membuat isi rata tengah */
+
+    gap: 30px;
+    /* Untuk memberi jarak antar card */
+
+    background: white;
+    /* Untuk memberi background putih */
+
+    padding: 40px;
+    /* Untuk memberi jarak isi */
+
+    border-radius: 20px;
+    /* Untuk membuat sudut melengkung */
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    /* Untuk memberi bayangan */
+
+    flex-wrap: wrap;
+    /* Untuk membuat responsive */
+}
+
+/* BAGIAN ISI CARD */
+.card{
+
+    flex: 1;
+    /* Untuk membuat ukuran card menyesuaikan */
+
+    min-width: 250px;
+    /* Untuk menentukan lebar minimal */
+
+    text-align: center;
+    /* Untuk membuat teks rata tengah */
+
+    transition: 0.3s;
+    /* Untuk memberi animasi */
+}
+
+/* BAGIAN HOVER CARD */
+.card:hover{
+
+    transform: translateY(-5px);
+    /* Untuk membuat card naik sedikit */
+}
+
+/* BAGIAN GAMBAR CARD */
+.card img{
+
+    width: 100%;
+    /* Untuk membuat gambar memenuhi card */
+
+    border-radius: 10px;
+    /* Untuk membuat sudut gambar melengkung */
+
+    margin-bottom: 15px;
+    /* Untuk memberi jarak bawah */
+}
+
+/* BAGIAN JUDUL CARD */
+.card h3{
+
+    color: #fc568d;
+    /* Untuk memberi warna judul */
+
+    margin-bottom: 15px;
+    /* Untuk memberi jarak bawah */
+}
+
+/* BAGIAN TEKS CARD */
+.card p{
+
+    margin-bottom: 20px;
+    /* Untuk memberi jarak bawah teks */
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+/* BAGIAN FOOTER */
+footer{
+    
+    background: #fc568d;
+    /* Untuk memberi warna footer */
+
+    color: white;
+    /* Untuk memberi warna teks */
+
+    text-align: center;
+    /* Untuk membuat teks rata tengah */
+
+    padding: 20px;
+    /* Untuk memberi jarak isi footer */
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+/* BAGIAN RESPONSIVE MOBILE */
+@media(max-width: 768px){
+
+    /* BAGIAN NAVBAR MOBILE */
+    nav{
+
+        flex-direction: column;
+        /* Untuk membuat navbar vertikal */
+
+        text-align: center;
+        /* Untuk membuat teks rata tengah */
+    }
+
+    /* BAGIAN MENU MOBILE */
+    .menu{
+
+        justify-content: center;
+        /* Untuk membuat menu rata tengah */
+
+        margin-top: 10px;
+        /* Untuk memberi jarak atas */
+    }
+
+    /* BAGIAN LINK MOBILE */
+    nav a{
+
+        margin: 10px;
+        /* Untuk memberi jarak antar menu */
+    }
+
+    /* BAGIAN HERO MOBILE */
+    .hero{
+
+        height: 80vh;
+        /* Untuk memperkecil tinggi hero */
+    }
+
+    /* BAGIAN JUDUL HERO MOBILE */
+    .hero-content h2{
+
+        font-size: 35px;
+        /* Untuk memperkecil ukuran judul */
+    }
+
+    /* BAGIAN TEKS HERO MOBILE */
+    .hero-content p{
+
+        font-size: 18px;
+        /* Untuk memperkecil ukuran teks */
+    }
+
+    /* BAGIAN SECTION MOBILE */
+    section{
+
+        padding: 50px 20px;
+        /* Untuk memperkecil padding */
+    }
+
+    /* BAGIAN INFORMASI MOBILE */
+    .informasi{
+
+        flex-direction: column;
+        /* Untuk membuat gambar dan teks vertikal */
+    }
+
+    /* BAGIAN GAMBAR MOBILE */
+    .informasi img{
+
+        max-width: 100%;
+        /* Untuk membuat gambar full layar */
+    }
+
+    /* BAGIAN JUDUL SECTION MOBILE */
+    .section-title h2{
+
+        font-size: 28px;
+        /* Untuk memperkecil ukuran judul */
+    }
+
+    /* BAGIAN CARD MOBILE */
+    .cards{
+
+        flex-direction: column;
+        /* Untuk membuat card tersusun vertikal */
+    }
+}
